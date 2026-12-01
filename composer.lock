@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "17946b9083901e968b76b18d43ee9209",
+    "content-hash": "5b5fba22452ae1593ed1d0752006a246",
     "packages": [
         {
             "name": "azuyalabs/yasumi",
@@ -747,16 +747,16 @@
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d"
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/f3202fa1b5097b0af062dc978b32ecf63404e31d",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -769,7 +769,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -794,7 +794,7 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -814,7 +814,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/error-handler",
@@ -1593,16 +1593,16 @@
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.38.1",
+            "version": "v1.43.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "e9247d281d694a5120554d9afaf54e070e88a603"
+                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/e9247d281d694a5120554d9afaf54e070e88a603",
-                "reference": "e9247d281d694a5120554d9afaf54e070e88a603",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
                 "shasum": ""
             },
             "require": {
@@ -1651,7 +1651,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.38.1"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
             },
             "funding": [
                 {
@@ -1671,7 +1671,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-26T05:58:03+00:00"
+            "time": "2026-10-15T09:18:53+00:00"
         },
         {
             "name": "symfony/polyfill-intl-icu",
@@ -1763,16 +1763,16 @@
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
-            "version": "v1.38.0",
+            "version": "v1.43.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-normalizer.git",
-                "reference": "2d446c214bdbe5b71bde5011b060a05fece3ae6b"
+                "reference": "ebd57ccc7edb93d632e184efbe7693d2517bab3b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-normalizer/zipball/2d446c214bdbe5b71bde5011b060a05fece3ae6b",
-                "reference": "2d446c214bdbe5b71bde5011b060a05fece3ae6b",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-normalizer/zipball/ebd57ccc7edb93d632e184efbe7693d2517bab3b",
+                "reference": "ebd57ccc7edb93d632e184efbe7693d2517bab3b",
                 "shasum": ""
             },
             "require": {
@@ -1824,7 +1824,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-normalizer/tree/v1.38.0"
+                "source": "https://github.com/symfony/polyfill-intl-normalizer/tree/v1.43.0"
             },
             "funding": [
                 {
@@ -1844,20 +1844,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-25T13:48:31+00:00"
+            "time": "2026-09-23T22:02:09+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.38.2",
+            "version": "v1.43.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6"
+                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6",
-                "reference": "d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
                 "shasum": ""
             },
             "require": {
@@ -1909,7 +1909,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.38.2"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
             },
             "funding": [
                 {
@@ -1929,7 +1929,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-27T06:59:30+00:00"
+            "time": "2026-10-28T09:35:49+00:00"
         },
         {
             "name": "symfony/polyfill-php83",
@@ -2351,35 +2351,34 @@
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.13",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "961683010db3b27ec6ebcd7308e6e1ee8fa7ffde"
+                "reference": "24a5a339853a0742edfc8a456d55e3314d489555"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/961683010db3b27ec6ebcd7308e6e1ee8fa7ffde",
-                "reference": "961683010db3b27ec6ebcd7308e6e1ee8fa7ffde",
+                "url": "https://api.github.com/repos/symfony/string/zipball/24a5a339853a0742edfc8a456d55e3314d489555",
+                "reference": "24a5a339853a0742edfc8a456d55e3314d489555",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2",
-                "symfony/deprecation-contracts": "^2.5|^3.0",
-                "symfony/polyfill-ctype": "~1.8",
-                "symfony/polyfill-intl-grapheme": "~1.33",
-                "symfony/polyfill-intl-normalizer": "~1.0",
-                "symfony/polyfill-mbstring": "~1.0"
+                "php": ">=8.4.1",
+                "symfony/polyfill-ctype": "^1.8",
+                "symfony/polyfill-intl-grapheme": "^1.33",
+                "symfony/polyfill-intl-normalizer": "^1.0",
+                "symfony/polyfill-mbstring": "^1.0"
             },
             "conflict": {
                 "symfony/translation-contracts": "<2.5"
             },
             "require-dev": {
-                "symfony/emoji": "^7.1|^8.0",
-                "symfony/http-client": "^6.4|^7.0|^8.0",
-                "symfony/intl": "^6.4|^7.0|^8.0",
+                "symfony/emoji": "^7.4|^8.0",
+                "symfony/http-client": "^7.4|^8.0",
+                "symfony/intl": "^7.4|^8.0",
                 "symfony/translation-contracts": "^2.5|^3.0",
-                "symfony/var-exporter": "^6.4|^7.0|^8.0"
+                "symfony/var-exporter": "^7.4|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -2418,7 +2417,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.13"
+                "source": "https://github.com/symfony/string/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -2438,7 +2437,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-23T15:23:29+00:00"
+            "time": "2026-11-27T13:28:56+00:00"
         },
         {
             "name": "symfony/translation-contracts",
@@ -2961,24 +2960,24 @@
     "packages-dev": [
         {
             "name": "brick/math",
-            "version": "0.14.8",
+            "version": "1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/brick/math.git",
-                "reference": "63422359a44b7f06cae63c3b429b59e8efcc0629"
+                "reference": "2effe05d2177c451b86c6a073196a4034c02f211"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/brick/math/zipball/63422359a44b7f06cae63c3b429b59e8efcc0629",
-                "reference": "63422359a44b7f06cae63c3b429b59e8efcc0629",
+                "url": "https://api.github.com/repos/brick/math/zipball/2effe05d2177c451b86c6a073196a4034c02f211",
+                "reference": "2effe05d2177c451b86c6a073196a4034c02f211",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.2"
             },
             "require-dev": {
-                "php-coveralls/php-coveralls": "^2.2",
-                "phpstan/phpstan": "2.1.22",
+                "phpstan/phpstan": "2.2.13",
+                "phpstan/phpstan-phpunit": "2.0.18",
                 "phpunit/phpunit": "^11.5"
             },
             "type": "library",
@@ -3009,7 +3008,7 @@
             ],
             "support": {
                 "issues": "https://github.com/brick/math/issues",
-                "source": "https://github.com/brick/math/tree/0.14.8"
+                "source": "https://github.com/brick/math/tree/1.0.0"
             },
             "funding": [
                 {
@@ -3017,7 +3016,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-02-10T14:33:43+00:00"
+            "time": "2026-09-12T10:28:18+00:00"
         },
         {
             "name": "doctrine/annotations",
@@ -3241,19 +3240,20 @@
         },
         {
             "name": "flow-php/array-dot",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/array-dot.git",
-                "reference": "7c0b7f16b12b6e5239ecf487908bfe78673d1f22"
+                "reference": "15f26c698ccc6f8060e5c29c3ba75a637bc8499b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/array-dot/zipball/7c0b7f16b12b6e5239ecf487908bfe78673d1f22",
-                "reference": "7c0b7f16b12b6e5239ecf487908bfe78673d1f22",
+                "url": "https://api.github.com/repos/flow-php/array-dot/zipball/15f26c698ccc6f8060e5c29c3ba75a637bc8499b",
+                "reference": "15f26c698ccc6f8060e5c29c3ba75a637bc8499b",
                 "shasum": ""
             },
             "require": {
+                "flow-php/types": "self.version",
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0"
             },
             "type": "library",
@@ -3283,36 +3283,33 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/array-dot/issues",
-                "source": "https://github.com/flow-php/array-dot/tree/0.31.0"
+                "source": "https://github.com/flow-php/array-dot/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2026-01-19T09:55:20+00:00"
+            "time": "2026-11-04T19:40:10+00:00"
         },
         {
             "name": "flow-php/etl",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/etl.git",
-                "reference": "34a6e48efe93801f2ac29fefcb2ef2f474f928c9"
+                "reference": "7152f23e5b1cf90fe400e91a15583cfab0f6b794"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/etl/zipball/34a6e48efe93801f2ac29fefcb2ef2f474f928c9",
-                "reference": "34a6e48efe93801f2ac29fefcb2ef2f474f928c9",
+                "url": "https://api.github.com/repos/flow-php/etl/zipball/7152f23e5b1cf90fe400e91a15583cfab0f6b794",
+                "reference": "7152f23e5b1cf90fe400e91a15583cfab0f6b794",
                 "shasum": ""
             },
             "require": {
-                "brick/math": "^0.11 || ^0.12 || ^0.13 || ^0.14",
+                "brick/math": "^0.12 || ^0.13 || ^0.14 || ^0.15 || ^0.16 || ^0.17 || ^0.18 || ^1.0",
+                "composer-runtime-api": "^2.2",
                 "ext-json": "*",
                 "flow-php/array-dot": "self.version",
                 "flow-php/filesystem": "self.version",
@@ -3321,20 +3318,26 @@
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
                 "psr/clock": "^1.0",
                 "psr/simple-cache": "^1.0 || ^2.0 || ^3.0",
-                "symfony/string": "^6.4 || ^7.3 || ^8.0",
-                "webmozart/glob": "^3.0 || ^4.0"
+                "symfony/string": "^6.4 || ^7.4 || ^8.0"
+            },
+            "conflict": {
+                "ext-flow_php": "<0.45"
             },
             "require-dev": {
                 "ramsey/uuid": "^4.5",
-                "symfony/uid": "^6.4 || ^7.3 || ^8.0"
+                "symfony/polyfill-mbstring": "^1.33",
+                "symfony/uid": "^6.4 || ^7.4 || ^8.0"
             },
             "suggest": {
+                "ext-apcu": "Allows using ApcuCache as a pipeline cache implementation",
                 "ext-bcmath": "BCMath extension for PHP for more precise calculations"
             },
             "type": "library",
             "autoload": {
                 "files": [
-                    "src/Flow/ETL/DSL/functions.php"
+                    "src/Flow/ETL/DSL/functions.php",
+                    "src/Flow/Floe/DSL/functions.php",
+                    "src/Flow/Serializer/DSL/functions.php"
                 ],
                 "psr-4": {
                     "Flow\\": [
@@ -3355,39 +3358,38 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/etl/issues",
-                "source": "https://github.com/flow-php/etl/tree/0.31.0"
+                "source": "https://github.com/flow-php/etl/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2026-01-19T12:58:02+00:00"
+            "time": "2026-11-17T16:53:26+00:00"
         },
         {
             "name": "flow-php/etl-adapter-http",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/etl-adapter-http.git",
-                "reference": "2353aae484d9f4eb07efae8f81c3acbfa006bdea"
+                "reference": "20f287ddbe809d654f6dc440385dd03ce97d516d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/etl-adapter-http/zipball/2353aae484d9f4eb07efae8f81c3acbfa006bdea",
-                "reference": "2353aae484d9f4eb07efae8f81c3acbfa006bdea",
+                "url": "https://api.github.com/repos/flow-php/etl-adapter-http/zipball/20f287ddbe809d654f6dc440385dd03ce97d516d",
+                "reference": "20f287ddbe809d654f6dc440385dd03ce97d516d",
                 "shasum": ""
             },
             "require": {
+                "ext-dom": "*",
                 "ext-json": "*",
+                "flow-php/array-dot": "self.version",
                 "flow-php/etl": "self.version",
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
-                "psr/http-client": "^1.0"
+                "psr/http-client": "^1.0",
+                "psr/http-factory": "^1.0"
             },
             "require-dev": {
                 "nyholm/psr7": "^1.8",
@@ -3418,39 +3420,41 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/etl-adapter-http/issues",
-                "source": "https://github.com/flow-php/etl-adapter-http/tree/0.31.0"
+                "source": "https://github.com/flow-php/etl-adapter-http/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2025-12-13T19:30:32+00:00"
+            "time": "2026-11-15T21:32:53+00:00"
         },
         {
             "name": "flow-php/etl-adapter-json",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/etl-adapter-json.git",
-                "reference": "a1ba168d4fc996d25ad9142677513ae155b078ed"
+                "reference": "82c1a925f4f7544c9d3aa57cde074ae2188ea664"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/etl-adapter-json/zipball/a1ba168d4fc996d25ad9142677513ae155b078ed",
-                "reference": "a1ba168d4fc996d25ad9142677513ae155b078ed",
+                "url": "https://api.github.com/repos/flow-php/etl-adapter-json/zipball/82c1a925f4f7544c9d3aa57cde074ae2188ea664",
+                "reference": "82c1a925f4f7544c9d3aa57cde074ae2188ea664",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "flow-php/etl": "self.version",
-                "halaxa/json-machine": "^1.1",
-                "php": "~8.3.0 || ~8.4.0 || ~8.5.0"
+                "flow-php/filesystem": "self.version",
+                "halaxa/json-machine": "^1.2",
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+                "psr/http-client": "^1.0",
+                "psr/http-factory": "^1.0"
+            },
+            "conflict": {
+                "ext-flow_php": "<0.45"
             },
             "type": "library",
             "autoload": {
@@ -3478,38 +3482,35 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/etl-adapter-json/issues",
-                "source": "https://github.com/flow-php/etl-adapter-json/tree/0.31.0"
+                "source": "https://github.com/flow-php/etl-adapter-json/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2026-01-18T22:53:46+00:00"
+            "time": "2026-11-11T23:31:06+00:00"
         },
         {
             "name": "flow-php/filesystem",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/filesystem.git",
-                "reference": "9a92c442feb3ee3e5e266d7c64d331c7edb4654b"
+                "reference": "91d40384d175519cef942a7d6eda3f72fa7b3547"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/filesystem/zipball/9a92c442feb3ee3e5e266d7c64d331c7edb4654b",
-                "reference": "9a92c442feb3ee3e5e266d7c64d331c7edb4654b",
+                "url": "https://api.github.com/repos/flow-php/filesystem/zipball/91d40384d175519cef942a7d6eda3f72fa7b3547",
+                "reference": "91d40384d175519cef942a7d6eda3f72fa7b3547",
                 "shasum": ""
             },
             "require": {
+                "flow-php/telemetry": "self.version",
                 "flow-php/types": "self.version",
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
-                "webmozart/glob": "^3.0 || ^4.0"
+                "symfony/polyfill-mbstring": "^1.33"
             },
             "type": "library",
             "autoload": {
@@ -3540,37 +3541,35 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/filesystem/issues",
-                "source": "https://github.com/flow-php/filesystem/tree/0.31.0"
+                "source": "https://github.com/flow-php/filesystem/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2025-12-12T10:55:46+00:00"
+            "time": "2026-11-11T23:30:50+00:00"
         },
         {
             "name": "flow-php/telemetry",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/telemetry.git",
-                "reference": "32ff43a631896ba6295e674e300541eb65edc9ce"
+                "reference": "4618491c4fe0f832052008789d8c85b19d210b1f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/telemetry/zipball/32ff43a631896ba6295e674e300541eb65edc9ce",
-                "reference": "32ff43a631896ba6295e674e300541eb65edc9ce",
+                "url": "https://api.github.com/repos/flow-php/telemetry/zipball/4618491c4fe0f832052008789d8c85b19d210b1f",
+                "reference": "4618491c4fe0f832052008789d8c85b19d210b1f",
                 "shasum": ""
             },
             "require": {
+                "composer-runtime-api": "^2.2",
                 "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
-                "psr/clock": "^1.0"
+                "psr/clock": "^1.0",
+                "symfony/polyfill-mbstring": "^1.33"
             },
             "type": "library",
             "autoload": {
@@ -3596,36 +3595,33 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/telemetry/issues",
-                "source": "https://github.com/flow-php/telemetry/tree/0.31.0"
+                "source": "https://github.com/flow-php/telemetry/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2026-01-16T22:44:33+00:00"
+            "time": "2026-11-17T16:53:38+00:00"
         },
         {
             "name": "flow-php/types",
-            "version": "0.31.0",
+            "version": "0.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/types.git",
-                "reference": "4af1b09a0a379ce33e251fe56c8a90fe39c67522"
+                "reference": "7f9189240217b3f4dceebbdeefbd6a5cdc97a6d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/types/zipball/4af1b09a0a379ce33e251fe56c8a90fe39c67522",
-                "reference": "4af1b09a0a379ce33e251fe56c8a90fe39c67522",
+                "url": "https://api.github.com/repos/flow-php/types/zipball/7f9189240217b3f4dceebbdeefbd6a5cdc97a6d3",
+                "reference": "7f9189240217b3f4dceebbdeefbd6a5cdc97a6d3",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+                "symfony/polyfill-mbstring": "^1.33"
             },
             "type": "library",
             "autoload": {
@@ -3649,19 +3645,15 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/types/issues",
-                "source": "https://github.com/flow-php/types/tree/0.31.0"
+                "source": "https://github.com/flow-php/types/tree/0.48.0"
             },
             "funding": [
                 {
                     "url": "https://flow-php.com/sponsor",
                     "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
                 }
             ],
-            "time": "2025-12-20T17:43:26+00:00"
+            "time": "2026-11-17T16:53:34+00:00"
         },
         {
             "name": "google/apiclient",
@@ -4173,20 +4165,20 @@
         },
         {
             "name": "halaxa/json-machine",
-            "version": "1.2.6",
+            "version": "1.2.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/halaxa/json-machine.git",
-                "reference": "8bf0b0ff6ff60ab480778eaa5ad7d505b442c2d4"
+                "reference": "2c53c1f1a028989afb43c5f413c9fedfe564eae4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/halaxa/json-machine/zipball/8bf0b0ff6ff60ab480778eaa5ad7d505b442c2d4",
-                "reference": "8bf0b0ff6ff60ab480778eaa5ad7d505b442c2d4",
+                "url": "https://api.github.com/repos/halaxa/json-machine/zipball/2c53c1f1a028989afb43c5f413c9fedfe564eae4",
+                "reference": "2c53c1f1a028989afb43c5f413c9fedfe564eae4",
                 "shasum": ""
             },
             "require": {
-                "php": "7.2 - 8.5"
+                "php": "7.2 - 8.6"
             },
             "require-dev": {
                 "ext-json": "*",
@@ -4223,7 +4215,7 @@
             "description": "Efficient, easy-to-use and fast JSON pull parser",
             "support": {
                 "issues": "https://github.com/halaxa/json-machine/issues",
-                "source": "https://github.com/halaxa/json-machine/tree/1.2.6"
+                "source": "https://github.com/halaxa/json-machine/tree/1.2.7"
             },
             "funding": [
                 {
@@ -4231,7 +4223,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2025-12-05T14:53:09+00:00"
+            "time": "2026-11-21T15:26:54+00:00"
         },
         {
             "name": "masterminds/html5",
